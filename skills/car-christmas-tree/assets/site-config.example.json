@@ -1,0 +1,8 @@
+{
+  "title": "圣诞快乐",
+  "recipient": "",
+  "theme": "silver-blue",
+  "snow": true,
+  "gesture": {"optIn": true, "bothPalmsHoldMs": 700, "releaseMs": 500, "fireworksCooldownMs": 4000},
+  "mode": "standalone"
+}
